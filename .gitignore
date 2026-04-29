@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.npy
+catboost_info/
+checkpoints/
+sbert_finetuned/
+sbert_mpnet_finetuned/
